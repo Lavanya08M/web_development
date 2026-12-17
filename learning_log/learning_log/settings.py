@@ -33,6 +33,7 @@ ALLOWED_HOSTS = []
 INSTALLED_APPS = [
     # My apps
     'learning_logs.apps.LearningLogsConfig',
+    'users.apps.UsersConfig',
     # Default django apps.
     'django.contrib.admin',
     'django.contrib.auth',
